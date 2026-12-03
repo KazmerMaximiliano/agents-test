@@ -1,0 +1,9 @@
+# metrics-tracker runtime state (open tasks, session map)
+.claude/metrics-state.json
+metrics.json.lock
+
+# ui-visual-verifier evidence (screenshots, diffs)
+.ui-verify/
+
+# local-only Claude settings
+.claude/settings.local.json

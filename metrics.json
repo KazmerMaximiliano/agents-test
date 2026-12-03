@@ -1,0 +1,40 @@
+[
+  {
+    "session_id": "sesion-03-12-2026-1",
+    "start": "2026-12-03T09:17:46.448-03:00",
+    "end": "2026-12-03T09:42:52.893-03:00",
+    "summary": {
+      "total_tokens": 2506047,
+      "total_execution_time_sec": 743,
+      "total_review_time_sec": 99
+    },
+    "tasks": [
+      {
+        "task_id": 1,
+        "prompt": "Actúa como un Arquitecto Principal de Software Full-Stack y Especialista en Ingeniería Agéntica (AI-Driven Development). Tu misión actual NO es desarrollar el código de negocio de la aplicación de Sa…",
+        "start": "2026-12-03T09:28:51.064-03:00",
+        "end": "2026-12-03T09:30:49.760-03:00",
+        "execution_time_sec": 119,
+        "review_time_sec": 0,
+        "tokens": {
+          "input": 244101,
+          "output": 10177,
+          "total": 254278
+        }
+      },
+      {
+        "task_id": 2,
+        "prompt": "El plan es bueno solo me falto agregar un subagente adicional para la verificacion de la UI, si se cuenta con un diseño, este deberia verificar que el mismo sea identico al implementado, y sino se cu…",
+        "start": "2026-12-03T09:32:28.468-03:00",
+        "end": "2026-12-03T09:42:52.893-03:00",
+        "execution_time_sec": 624,
+        "review_time_sec": 99,
+        "tokens": {
+          "input": 2200057,
+          "output": 51712,
+          "total": 2251769
+        }
+      }
+    ]
+  }
+]
